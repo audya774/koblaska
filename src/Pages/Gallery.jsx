@@ -11,33 +11,8 @@ import { useSpring, animated } from "@react-spring/web";
 
 const Carousel = () => {
 	const [images] = useState([
-		"/gallery/image01.jpg",
-		"/gallery/image02.jpg",
-		"/gallery/image03.jpg",
-		"/gallery/image04.jpg",
-		"/gallery/image05.jpg",
-		"/gallery/image06.jpg",
-		"/gallery/image07.jpg",
-		"/gallery/image08.jpg",
-		"/gallery/image09.jpg",
-		"/gallery/image10.jpg",
-		"/gallery/image11.jpg",
-		"/gallery/image12.jpg",
-		"/gallery/image13.jpg",
-		"/gallery/image14.jpg",
-		"/gallery/image15.jpg",
-		"/gallery/image16.jpg",
 		"/gallery/image17.jpg",
-		"/gallery/image18.jpg",
-		"/gallery/image19.jpg",
-		"/gallery/image20.jpg",
-		"/gallery/image21.jpg",
-		"/gallery/image22.jpg",
-		"/gallery/image23.jpg",
-		"/gallery/image24.jpg",
-		"/gallery/image25.jpg",
-		"/gallery/image26.jpg",
-		"/gallery/image27.jpg",
+	
 	]);
 	const [open, setOpen] = useState(false);
 	const [selectedImage, setSelectedImage] = useState(null);
